@@ -1,0 +1,12 @@
+kedua.onnx
+
+Model: HisnLabs/tajweed-v2 (https://huggingface.co/HisnLabs/tajweed-v2), Apache License 2.0.
+Dilatih dengan keluaran Quran Muaalem (obadx/muaalem-model-v3_2), Quran Muaalem License (QML) 1.1.
+Berkas asal: model-int8.onnx.
+
+Perubahan / Modified file: perhitungan ciri suara (log-mel) digabungkan ke dalam model sehingga masukannya suara 16 kHz. Bobotnya tidak diubah.
+The log-mel front end was merged into the graph; the weights are unchanged.
+
+This Quranic Teacher is an artificial-intelligence model that may make mistakes. It is intended for assistance only and must not be relied upon. It is not a replacement for a proficient, authorized teacher, because the Quran is only received through oral transmission (mushafahah).
+
+هذا المعلّم القرآني نموذج ذكاء اصطناعي قد يخطئ؛ فهو للإعانة فقط ولا يُعتمد عليه، وليس بديلاً عن معلّمٍ مُتقِنٍ مُجاز؛ لأنّ القرآن لا يُؤخذ إلا بالمشافهة.
